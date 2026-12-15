@@ -1,0 +1,41 @@
+1)function
+2)module
+3)package
+4)libraries
+-------------
+libraries:-
+NumPy
+matplotlib
+seaborn
+pandas
+--------
+NumPy
+
+NumPy stands for numerical python
+used for numerical calculation
+---------------
+
+ndarray
+
+it introduce the core ndarray (N-dimensional array)
+ndarray: ds for working with vectors ,matrices and higher dimensional transors
+------------------------------------------------------------
+NumPy it's a homogenous
+it is a table of elements .all the same type
+indexed by tuple by positive integers
+------------------------------------------
+1)0-D=>scalar:- single Pearson
+2)1-D=>vector:- bench
+3)2-D=>matrices:- 2 bench
+4)3-d=>tensors:- 2 layer
+-----------------------
+WHY NumPy
+
+fast computation
+efficient storage 
+vectorized operation
+broadcasting
+linear algebra support
+-----------------------------
+
+
